@@ -1,0 +1,50 @@
+:root {
+
+    --background-color: #fff;
+    --background-light: #fff;
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --primary-color: rgb(255, 0, 86);
+    --text-light: #0A0A0A;
+    --text-color: #575757;
+    --font-size: 16px;
+    --animation-speed: 3;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+/* quote */
+.section.quote{
+    display: block;
+    margin-top: 20px;
+    .q-text{
+        font-size: 1.2em;
+        line-height: 1.3;
+         
+        .symbol{
+            color: var(--primary-color);
+            font-weight: bolder;
+            font-size: 30px;
+            
+        }
+       
+    }
+    .q-author{
+        color: var(--text-light);
+        text-align: right;
+        margin-top: 1em;
+    }
+
+}
+ @media screen and (max-width: 768px){
+    .container{
+        padding-inline: 12vw;
+    }
+ }

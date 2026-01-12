@@ -1,0 +1,91 @@
+:root {
+
+    --background-color: #fff;
+    --background-light: #fff;
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --primary-color: rgb(255, 0, 86);
+    --text-light: #0A0A0A;
+    --text-color: #575757;
+    --font-size: 16px;
+    --animation-speed: 3;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ .section.chefs{
+    display: block;
+    margin-bottom: 80px;
+ }
+ 
+ .top-chefs-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    grid-gap: 1.5em;
+    margin-top: 30px;
+    margin-bottom: 80px;
+   
+ }
+ .chef-card{
+    display: flex;
+   
+    height: 120px;
+    img{
+        height: 100%;
+        width: 120px;
+        border-radius: 5px;
+        object-fit: cover;
+        box-shadow: 0 3px 6px var(--shadow-color);
+        
+    }
+      .container{
+        padding-inline:12vw ;
+    }
+    .chef-card-info{
+        height: 100%;
+        padding: .3em;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding-left: 1em;
+     
+        
+       
+        .chef-card-name{
+            font-size: 1.5em;
+            font-weight: bold;
+            color: var(--text-color);
+            
+        }
+        .chef-recipe-count , .chef-cuisine{
+            font-size: 1.2em;
+            color: var(--text-light);
+            padding: .2em;
+        }
+        .chef-icons{
+            font-size: 1.2em;
+           
+            svg{
+                margin: .2em;
+                &:nth-child(1){
+                    color: #0063f7;
+                }
+                 &:nth-child(2){
+                    color: #13b4ff;
+                }
+                 &:nth-child(3){
+                    color: #ff0056;
+                }
+            }
+        }
+    }
+ }
+ @media screen and (max-width: 768px){
+    .container{
+        padding-inline: 12vw;
+    }
+ }
+ 
