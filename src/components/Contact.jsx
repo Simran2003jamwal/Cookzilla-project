@@ -19,7 +19,7 @@ function Contact() {
     e.preventDefault(); 
 
     try {
-      await fetch("http://localhost:5000/api/contact", { 
+      await fetch("http://https://cookzilla-project.onrender.com/api/contact", { 
         method: "POST", 
         headers: { 
           "Content-Type": "application/json" 
